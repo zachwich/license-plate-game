@@ -249,19 +249,9 @@ h2 {
   touch-action: manipulation;
 }
 
-.garage {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 8px;
-  margin: 20px 0 8px;
-}
+#start-btn { margin-bottom: 16px; }
 
-.garage .rear {
-  display: block;
-  width: 32%;
-  height: auto;
-}
+.sky:has(#screen-start.is-active) main { flex: 0 0 auto; }
 
 .play:disabled {
   opacity: 0.55;
