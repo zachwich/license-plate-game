@@ -40,44 +40,80 @@
         <path d="M8 40 h128 v30 H22 Z" fill="#fff6df"/>
         <text x="72" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#6d2414">Welcome to Nevada</text>
       </g>
-      <rect x="0" y="640" width="1200" height="160" fill="#4d5563"/>
-      <rect x="0" y="668" width="1200" height="14" fill="#f2c14e"/>
-      <g fill="#f7f4ee">
-        <rect x="40" y="712" width="70" height="10"/>
-        <rect x="180" y="712" width="70" height="10"/>
-        <rect x="320" y="712" width="70" height="10"/>
-        <rect x="460" y="712" width="70" height="10"/>
-        <rect x="600" y="712" width="70" height="10"/>
-        <rect x="740" y="712" width="70" height="10"/>
-        <rect x="880" y="712" width="70" height="10"/>
-        <rect x="1020" y="712" width="70" height="10"/>
-      </g>
-      <g transform="translate(430 560)">
+      <g transform="translate(430 520)">
         <rect x="16" y="40" width="10" height="80" fill="#6b4428"/>
         <path d="M0 40 h170 l-14 48 H14 Z" fill="#1f4e89"/>
         <path d="M10 50 h136 v28 H22 Z" fill="#fff"/>
         <text x="78" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#163a66">Welcome to Ohio</text>
       </g>
     </svg>
-    <div class="car-lane">
-      <svg class="car car-a" viewBox="0 0 120 48" aria-hidden="true">
-        <ellipse cx="28" cy="40" rx="8" ry="8" fill="#243044"/>
-        <ellipse cx="92" cy="40" rx="8" ry="8" fill="#243044"/>
-        <path d="M14 34 h92 a8 8 0 0 0 8-8 v-4 H22 l10-12 h40 l14 12 h20 v12 a8 8 0 0 1-8 8 H22 a8 8 0 0 1-8-8z" fill="#e23d3d"/>
-        <path d="M40 14 h28 l8 10 H34z" fill="#d7f1ff"/>
-      </svg>
-      <svg class="car car-b" viewBox="0 0 120 48" aria-hidden="true">
-        <ellipse cx="28" cy="40" rx="8" ry="8" fill="#243044"/>
-        <ellipse cx="92" cy="40" rx="8" ry="8" fill="#243044"/>
-        <path d="M10 36 h100 a6 6 0 0 0 6-6 v-6 H18 l12-14 h36 l16 14 h28 v12 a6 6 0 0 1-6 6 H16 a6 6 0 0 1-6-6z" fill="#3d7ee0"/>
-        <path d="M38 12 h30 l10 12 H30z" fill="#d7f1ff"/>
-      </svg>
-      <svg class="car car-c" viewBox="0 0 120 48" aria-hidden="true">
-        <ellipse cx="30" cy="40" rx="8" ry="8" fill="#243044"/>
-        <ellipse cx="90" cy="40" rx="8" ry="8" fill="#243044"/>
-        <path d="M16 34 h88 a8 8 0 0 0 8-8 v-2 H24 l8-10 h46 l12 10 h22 v10 a8 8 0 0 1-8 8 H24 a8 8 0 0 1-8-8z" fill="#f2c14e"/>
-        <path d="M40 16 h34 l8 8 H34z" fill="#d7f1ff"/>
-      </svg>
+    <div class="highway" aria-hidden="true">
+      <div class="hwy-shoulder"></div>
+      <div class="lane lane-far">
+        <div class="mover mover-pathfinder">
+          <svg viewBox="0 0 168 72">
+            <circle cx="46" cy="58" r="13" fill="#243044"/>
+            <circle cx="46" cy="58" r="5.5" fill="#d5dde3"/>
+            <circle cx="124" cy="58" r="13" fill="#243044"/>
+            <circle cx="124" cy="58" r="5.5" fill="#d5dde3"/>
+            <path d="M18 52 V40 Q20 32 32 30 H48 L62 14 Q70 6 84 6 H118 Q130 6 136 16 L152 30 H158 Q164 32 164 42 V52 Q164 58 156 58 H140 V54 H108 V58 H62 V54 H30 V58 H24 Q18 58 18 52Z" fill="#9aa3ab"/>
+            <path d="M78 4.5 H124" stroke="#5c666d" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M84 1.5 H118" stroke="#5c666d" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M88 4.5 V1.5 M114 4.5 V1.5" stroke="#5c666d" stroke-width="2"/>
+            <path d="M66 16 H114 L126 30 H64Z" fill="#c5e8f8"/>
+            <path d="M88 16 V30 M104 16 V30" stroke="#667078" stroke-width="2.2"/>
+            <path d="M20 44 H160 V52 H20Z" fill="#3c444a"/>
+            <path d="M96 30 V50" stroke="#667078" stroke-width="1.6"/>
+            <rect x="158" y="34" width="6" height="6" rx="1" fill="#ffe7a3"/>
+            <rect x="16" y="34" width="5" height="8" rx="1" fill="#d23b3b"/>
+          </svg>
+        </div>
+        <div class="mover mover-blue">
+          <svg viewBox="0 0 120 48">
+            <ellipse cx="28" cy="40" rx="8" ry="8" fill="#243044"/>
+            <ellipse cx="92" cy="40" rx="8" ry="8" fill="#243044"/>
+            <path d="M10 36 h100 a6 6 0 0 0 6-6 v-6 H18 l12-14 h36 l16 14 h28 v12 a6 6 0 0 1-6 6 H16 a6 6 0 0 1-6-6z" fill="#3d7ee0"/>
+            <path d="M38 12 h30 l10 12 H30z" fill="#d7f1ff"/>
+          </svg>
+        </div>
+        <div class="mover mover-gold">
+          <svg viewBox="0 0 120 48">
+            <ellipse cx="30" cy="40" rx="8" ry="8" fill="#243044"/>
+            <ellipse cx="90" cy="40" rx="8" ry="8" fill="#243044"/>
+            <path d="M16 34 h88 a8 8 0 0 0 8-8 v-2 H24 l8-10 h46 l12 10 h22 v10 a8 8 0 0 1-8 8 H24 a8 8 0 0 1-8-8z" fill="#f2c14e"/>
+            <path d="M40 16 h34 l8 8 H34z" fill="#d7f1ff"/>
+          </svg>
+        </div>
+      </div>
+      <div class="hwy-dashes"></div>
+      <div class="lane lane-near">
+        <div class="mover mover-wrx">
+          <svg viewBox="0 0 168 62">
+            <circle cx="42" cy="50" r="11" fill="#243044"/>
+            <circle cx="42" cy="50" r="4.5" fill="#c5ddf8"/>
+            <circle cx="124" cy="50" r="11" fill="#243044"/>
+            <circle cx="124" cy="50" r="4.5" fill="#c5ddf8"/>
+            <path d="M16 44 L20 36 Q28 30 44 30 H60 L72 18 Q80 12 94 12 H114 Q124 14 130 22 L150 30 H156 Q162 32 162 40 V44 Q162 48 156 48 H138 V46 H110 V48 H56 V46 H30 V48 H22 Q16 48 16 44Z" fill="#0057c8"/>
+            <path d="M34 30 L40 22 H54 L58 30Z" fill="#003e96"/>
+            <path d="M43 24 H52" stroke="#9fd0ff" stroke-width="1.7"/>
+            <path d="M8 22 H26 L22 29 H12Z" fill="#003e96"/>
+            <path d="M16 29 V36" stroke="#003e96" stroke-width="2.5"/>
+            <path d="M76 18 H110 L122 28 H74Z" fill="#d7f3ff"/>
+            <path d="M94 18 V28" stroke="#003e96" stroke-width="2"/>
+            <path d="M24 41 H154" stroke="#003e96" stroke-width="3"/>
+            <rect x="154" y="34" width="7" height="5" rx="1" fill="#ffe7a3"/>
+            <rect x="14" y="34" width="5" height="6" rx="1" fill="#ff5a45"/>
+          </svg>
+        </div>
+        <div class="mover mover-red">
+          <svg viewBox="0 0 120 48">
+            <ellipse cx="28" cy="40" rx="8" ry="8" fill="#243044"/>
+            <ellipse cx="92" cy="40" rx="8" ry="8" fill="#243044"/>
+            <path d="M14 34 h92 a8 8 0 0 0 8-8 v-4 H22 l10-12 h40 l14 12 h20 v12 a8 8 0 0 1-8 8 H22 a8 8 0 0 1-8-8z" fill="#e23d3d"/>
+            <path d="M40 14 h28 l8 10 H34z" fill="#d7f1ff"/>
+          </svg>
+        </div>
+      </div>
     </div>
   </div>
   <div class="sky">
@@ -131,6 +167,7 @@
       </section>
 
       <section id="screen-results" class="screen" aria-labelledby="result-title">
+        <div id="result-vehicle" class="result-vehicle" aria-hidden="true"></div>
         <p class="score-kicker">Your score</p>
         <p class="score-num"><span id="score-big">0</span><span class="score-of">/10</span></p>
         <h2 id="result-title">Trip complete</h2>

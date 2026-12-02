@@ -8,7 +8,7 @@ Guess the US state from the art on its license plate. A game is 10 timed questio
 
 A plate comes up. You get four state names — the right one, plus three others — and 12 seconds. Pick the state that issued it. Running out of time counts as a miss.
 
-At the end you get your score, and every miss is shown again with the plate and the correct state. **Play again** deals a new set of 10.
+At the end you get your score, a roadside title picked at random for that score, and every miss shown again with the plate and the correct state. **Play again** deals a new set of 10.
 
 The state name is painted off each plate, and a state-shaped silhouette is filled in where a plate had one, so the art is the clue. More plate designs can be added per state later, and the game will pick among them at random. Unedited photos are in `images/plates/original/`.
 
