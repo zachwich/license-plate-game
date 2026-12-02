@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>License Plate Game</title>
+  <meta name="description" content="Name the US state from its license plate. Ten plates, twelve seconds each.">
+  <meta name="theme-color" content="#12151c">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky">
+    <header class="site-header">
+      <div class="brand">
+        <svg class="shield" viewBox="0 0 64 72" aria-hidden="true">
+          <path d="M6 4h52v34c0 20-26 30-26 30S6 58 6 38V4z" fill="#163f86"/>
+          <path d="M10 8h44v30c0 16-22 25-22 25S10 54 10 38V8z" fill="#1d4fa3"/>
+          <text x="32" y="28" text-anchor="middle" fill="#fff" font-size="11" font-family="Oswald, Arial, sans-serif">US</text>
+          <text x="32" y="48" text-anchor="middle" fill="#fff" font-size="18" font-family="Oswald, Arial, sans-serif">50</text>
+        </svg>
+        <p class="brand-name">License Plate Game</p>
+      </div>
+    </header>
+
+    <main id="app">
+      <section id="screen-start" class="screen is-active" aria-labelledby="title">
+        <h1 id="title">Name that plate</h1>
+        <p class="tagline">Fifty states. Twelve seconds. Don’t blink.</p>
+        <ul class="stats" aria-label="Game setup">
+          <li><strong id="stat-questions">10</strong><span>plates</span></li>
+          <li><strong id="stat-seconds">12</strong><span>seconds</span></li>
+          <li><strong id="stat-choices">4</strong><span>choices</span></li>
+        </ul>
+        <p id="how-to" class="how">
+          Ten plates, drawn from all 50 states. Four choices and 12 seconds on each one.
+          If the clock hits zero, that plate is a miss. You have to be able to see the plate art.
+        </p>
+        <p id="start-status" class="status" role="status">Loading the deck…</p>
+        <button id="start-btn" class="play" type="button" disabled>Start driving</button>
+      </section>
+
+      <section id="screen-game" class="screen" aria-labelledby="q-label">
+        <div class="hud">
+          <p id="q-label" class="hud-q" tabindex="-1">Plate 1 of 10</p>
+          <p class="timer-readout" id="timer-readout">12</p>
+          <p class="hud-score">Score <strong id="score-value">0</strong></p>
+        </div>
+        <div
+          id="timer"
+          class="timer-track"
+          role="progressbar"
+          aria-label="Seconds remaining"
+          aria-valuemin="0"
+          aria-valuemax="12"
+          aria-valuenow="12"
+        >
+          <div id="timer-fill" class="timer-fill"></div>
+        </div>
+        <figure class="plate-frame">
+          <div id="plate-window" class="plate-window">
+            <img id="plate-img" alt="A United States license plate" width="1200" height="600">
+          </div>
+        </figure>
+        <p id="status" class="status" aria-live="off"></p>
+        <div id="choices" class="choices"></div>
+        <p class="hint">Click a state, or press 1–4.</p>
+        <button id="quit-btn" class="text-btn" type="button">Quit to start</button>
+      </section>
+
+      <section id="screen-results" class="screen" aria-labelledby="result-title">
+        <p class="score-kicker">Your score</p>
+        <p class="score-num"><span id="score-big">0</span><span class="score-of">/10</span></p>
+        <h2 id="result-title">Trip complete</h2>
+        <p id="result-sub" class="tagline"></p>
+        <button id="again-btn" class="play" type="button">Play again</button>
+        <p id="named-line" class="named"></p>
+        <div id="missed-wrap" class="missed-wrap"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Real plates, stored in this project.</p>
+      <button id="credits-btn" class="text-btn" type="button">Photo credits</button>
+    </footer>
+  </div>
+
+  <p id="live" class="sr-only" aria-live="polite"></p>
+
+  <dialog id="credits-dialog" aria-labelledby="credits-title">
+    <div class="credits-card">
+      <header class="credits-head">
+        <h2 id="credits-title">Photo credits</h2>
+        <button id="credits-close" class="play play-small" type="button">Close</button>
+      </header>
+      <p class="credits-intro">
+        Every plate photo is from Wikimedia Commons under a license that allows reuse,
+        and the file itself lives in this project. “Resized” means the copy was scaled
+        down for faster loading. The plate was not redesigned. Full table: CREDITS.md in the repo.
+      </p>
+      <ul id="credits-list" class="credits-list"></ul>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="boot">This game needs JavaScript.</p>
+  </noscript>
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,731 @@
+{
+  "settings": {
+    "questionsPerGame": 10,
+    "secondsPerQuestion": 12,
+    "choices": 4
+  },
+  "states": [
+    {
+      "id": "al",
+      "name": "Alabama",
+      "plates": [
+        {
+          "image": "images/plates/al.jpg",
+          "label": "1996 passenger plate",
+          "author": "Jaycarlcooper",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:1996_Alabama_license_plate_11X9_130.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "ak",
+      "name": "Alaska",
+      "plates": [
+        {
+          "image": "images/plates/ak.jpg",
+          "label": "2020 passenger plate",
+          "author": "Zcarstvnz",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Alaska_2020_License_Plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "az",
+      "name": "Arizona",
+      "plates": [
+        {
+          "image": "images/plates/az.jpg",
+          "label": "2005 passenger plate",
+          "author": "Dax44",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2005_Arizona_License_Plate.png",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "ar",
+      "name": "Arkansas",
+      "plates": [
+        {
+          "image": "images/plates/ar.jpg",
+          "label": "2011 passenger plate",
+          "author": "SuperSonic337",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Arkansas_2011_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "ca",
+      "name": "California",
+      "plates": [
+        {
+          "image": "images/plates/ca.jpg",
+          "label": "2018 passenger plate",
+          "author": "Zcarstvnz",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:California_2018_License_Plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "co",
+      "name": "Colorado",
+      "plates": [
+        {
+          "image": "images/plates/co.jpg",
+          "label": "2018 passenger plate",
+          "author": "CA81enjoyer",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Colorado_2018_License_Plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "ct",
+      "name": "Connecticut",
+      "plates": [
+        {
+          "image": "images/plates/ct.jpg",
+          "label": "2013\u20132015 passenger plate",
+          "author": "David Nicholson",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2013_to_2015_Connecticut_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "de",
+      "name": "Delaware",
+      "plates": [
+        {
+          "image": "images/plates/de.jpg",
+          "label": "2001 passenger plate",
+          "author": "Awmcphee",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:2001_Delaware_license_plate_532484.jpg",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "fl",
+      "name": "Florida",
+      "plates": [
+        {
+          "image": "images/plates/fl.jpg",
+          "label": "2018 passenger plate",
+          "author": "Dickelbers",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2018_Florida_license_plate_IYT_E32.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "ga",
+      "name": "Georgia",
+      "plates": [
+        {
+          "image": "images/plates/ga.jpg",
+          "label": "2011 passenger plate",
+          "author": "Jaycarlcooper",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2011_Georgia_license_plate_BGY_2780.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "hi",
+      "name": "Hawaii",
+      "plates": [
+        {
+          "image": "images/plates/hi.jpg",
+          "label": "2025 sample plate",
+          "author": "Hawaiian DMV",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Hawaiian_sample_license_plate%2C_2025.png",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "id",
+      "name": "Idaho",
+      "plates": [
+        {
+          "image": "images/plates/id.jpg",
+          "label": "1990 passenger plate",
+          "author": "Jaycarlcooper",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Idaho_1990_license_plate_-_8B_58_507.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "il",
+      "name": "Illinois",
+      "plates": [
+        {
+          "image": "images/plates/il.jpg",
+          "label": "2017 passenger plate",
+          "author": "SaltyCruton",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:2017_Illinois_License_Plate.png",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "name": "Indiana",
+      "plates": [
+        {
+          "image": "images/plates/in.jpg",
+          "label": "Passenger plate",
+          "author": "SuperSonic337",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Indiana_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "name": "Iowa",
+      "plates": [
+        {
+          "image": "images/plates/ia.jpg",
+          "label": "Passenger plate",
+          "author": "SuperSonic337",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Iowa_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
+    },
+    {
+      "id": "ks",
+      "name": "Kansas",
+      "plates": [
+        {
+          "image": "images/plates/ks.jpg",
+          "label": "2009 passenger plate",
+          "author": "Stowellg",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kansas_'09_Plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "ky",
+      "name": "Kentucky",
+      "plates": [
+        {
+          "image": "images/plates/ky.jpg",
+          "label": "2021 passenger plate",
+          "author": "Bramwellelijah7",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kentucky_License_Plate_2021.jpg",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
+    },
+    {
+      "id": "la",
+      "name": "Louisiana",
+      "plates": [
+        {
+          "image": "images/plates/la.jpg",
+          "label": "2026 passenger plate",
+          "author": "SuperSonic337",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Louisiana_2026_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "name": "Maine",
+      "plates": [
+        {
+          "image": "images/plates/me.png",
+          "label": "2025 sample plate",
+          "author": "Maine DMV",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Sample_license_plate_of_Maine%2C_2025.png"
+        }
+      ]
+    },
+    {
+      "id": "md",
+      "name": "Maryland",
+      "plates": [
+        {
+          "image": "images/plates/md.jpg",
+          "label": "2016 passenger plate",
+          "author": "Zcarstvnz",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Maryland_2016_License_Plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "ma",
+      "name": "Massachusetts",
+      "plates": [
+        {
+          "image": "images/plates/ma.jpg",
+          "label": "2011 passenger plate",
+          "author": "Zcarstvnz (original photo by Dickelbers)",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Massachusetts_2011_license_plate.png",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "mi",
+      "name": "Michigan",
+      "plates": [
+        {
+          "image": "images/plates/mi.jpg",
+          "label": "2017 passenger plate",
+          "author": "Jtplates",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:2017_Michigan_state_license_plate%2C_DNJ-0955.jpg",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "mn",
+      "name": "Minnesota",
+      "plates": [
+        {
+          "image": "images/plates/mn.jpg",
+          "label": "Passenger plate",
+          "author": "Drake317",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:ABC_123_currently_MN_plate_from_my_collection.png",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "ms",
+      "name": "Mississippi",
+      "plates": [
+        {
+          "image": "images/plates/ms.jpg",
+          "label": "2024 passenger plate",
+          "author": "SuperSonic337",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mississippi_2024_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
+    },
+    {
+      "id": "mo",
+      "name": "Missouri",
+      "plates": [
+        {
+          "image": "images/plates/mo.jpg",
+          "label": "2020 passenger plate",
+          "author": "Zcarstvnz",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Missouri_Passenger_Car_License_Plate_2020.png",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "mt",
+      "name": "Montana",
+      "plates": [
+        {
+          "image": "images/plates/mt.jpg",
+          "label": "2010\u2013present standard plate",
+          "author": "Broz1014",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Montana_2010-present_standard_plate_(new_font).jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "ne",
+      "name": "Nebraska",
+      "plates": [
+        {
+          "image": "images/plates/ne.jpg",
+          "label": "2017 passenger plate",
+          "author": "Ryansmith64",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2017_Nebraska_License_Plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "nv",
+      "name": "Nevada",
+      "plates": [
+        {
+          "image": "images/plates/nv.jpg",
+          "label": "2017 passenger plate",
+          "author": "Just A Car Guy",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2017_Nevada_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "nh",
+      "name": "New Hampshire",
+      "plates": [
+        {
+          "image": "images/plates/nh.jpg",
+          "label": "Passenger plate",
+          "author": "SuperSonic337",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:New_Hampshire_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
+    },
+    {
+      "id": "nj",
+      "name": "New Jersey",
+      "plates": [
+        {
+          "image": "images/plates/nj.jpg",
+          "label": "1997 passenger plate",
+          "author": "Holland with Boston",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:1997_New_Jersey_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "nm",
+      "name": "New Mexico",
+      "plates": [
+        {
+          "image": "images/plates/nm.jpg",
+          "label": "2019 passenger plate",
+          "author": "DodgeCaravan17",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2019_New_Mexico_License_Plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "ny",
+      "name": "New York",
+      "plates": [
+        {
+          "image": "images/plates/ny.jpg",
+          "label": "2010 passenger plate",
+          "author": "Supraphonic",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:New_York_plate_04-2010.png",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "nc",
+      "name": "North Carolina",
+      "plates": [
+        {
+          "image": "images/plates/nc.jpg",
+          "label": "2020 passenger plate",
+          "author": "Jettacar",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2020_North_Carolina_License_Plate.png",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "nd",
+      "name": "North Dakota",
+      "plates": [
+        {
+          "image": "images/plates/nd.jpg",
+          "label": "Passenger plate",
+          "author": "SuperSonic337",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:North_Dakota_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "oh",
+      "name": "Ohio",
+      "plates": [
+        {
+          "image": "images/plates/oh.jpg",
+          "label": "1996 passenger plate",
+          "author": "Lieutenant Ramathorn",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:1996_Ohio_License_Plate.jpg",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
+    },
+    {
+      "id": "ok",
+      "name": "Oklahoma",
+      "plates": [
+        {
+          "image": "images/plates/ok.jpg",
+          "label": "1989 passenger plate",
+          "author": "Zcarstvnz",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:1989_Oklahoma_license_plate_RRS-447.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "or",
+      "name": "Oregon",
+      "plates": [
+        {
+          "image": "images/plates/or.jpg",
+          "label": "2003 passenger plate",
+          "author": "Flxibles",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2003_Oregon_License_Plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "pa",
+      "name": "Pennsylvania",
+      "plates": [
+        {
+          "image": "images/plates/pa.jpg",
+          "label": "2010 passenger plate",
+          "author": "Awmcphee",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:2010_Pennsylvania_license_plate_-_HJG-7895.jpg",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "ri",
+      "name": "Rhode Island",
+      "plates": [
+        {
+          "image": "images/plates/ri.jpg",
+          "label": "Passenger plate",
+          "author": "Mikeyspeed7",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:License_Plate_of_Rhode_Island.png",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "sc",
+      "name": "South Carolina",
+      "plates": [
+        {
+          "image": "images/plates/sc.jpg",
+          "label": "1998\u20132008 passenger plate",
+          "author": "Connorm228",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:SC_Plate_98-08.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "sd",
+      "name": "South Dakota",
+      "plates": [
+        {
+          "image": "images/plates/sd.jpg",
+          "label": "Passenger plate",
+          "author": "SuperSonic337",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:South_Dakota_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "tn",
+      "name": "Tennessee",
+      "plates": [
+        {
+          "image": "images/plates/tn.jpg",
+          "label": "2021 base plate",
+          "author": "PlateNerd",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2021_Tennessee_base_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "tx",
+      "name": "Texas",
+      "plates": [
+        {
+          "image": "images/plates/tx.jpg",
+          "label": "2020 passenger plate",
+          "author": "Zcarstvnz",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Texas_Passenger_Car_License_Plate_2020.png",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "ut",
+      "name": "Utah",
+      "plates": [
+        {
+          "image": "images/plates/ut.jpg",
+          "label": "2018 passenger plate",
+          "author": "Dickelbers",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Utah_2018_license_plate_(USA).jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "vt",
+      "name": "Vermont",
+      "plates": [
+        {
+          "image": "images/plates/vt.jpg",
+          "label": "1991 passenger plate",
+          "author": "Unknown",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Vermont_1991_license_plate.jpg"
+        }
+      ]
+    },
+    {
+      "id": "va",
+      "name": "Virginia",
+      "plates": [
+        {
+          "image": "images/plates/va.jpg",
+          "label": "2016 passenger plate",
+          "author": "Virginian DMV",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Virginia_2016_License_Plate.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wa",
+      "name": "Washington",
+      "plates": [
+        {
+          "image": "images/plates/wa.jpg",
+          "label": "1997 passenger plate",
+          "author": "Pickn528",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:1997_Washington_state_license_plate.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "wv",
+      "name": "West Virginia",
+      "plates": [
+        {
+          "image": "images/plates/wv.jpg",
+          "label": "2008 passenger plate",
+          "author": "Dolan 2000",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:2008_West_Virginia_license_plate_-_NAD_434.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wi",
+      "name": "Wisconsin",
+      "plates": [
+        {
+          "image": "images/plates/wi.jpg",
+          "label": "2017 passenger plate",
+          "author": "Jtplates",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:WI_7digit_2017.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "resized": true
+        }
+      ]
+    },
+    {
+      "id": "wy",
+      "name": "Wyoming",
+      "plates": [
+        {
+          "image": "images/plates/wy.jpg",
+          "label": "1988\u20131992 passenger plate",
+          "author": "State of Wyoming",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Wyoming_license_plate%2C_1988-1992.png",
+          "resized": true
+        }
+      ]
+    }
+  ]
+}
