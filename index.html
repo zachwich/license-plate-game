@@ -10,6 +10,15 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <button id="mute-btn" class="mute" type="button" aria-pressed="false" aria-label="Mute sound">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path class="icon-on" fill="currentColor" d="M3 9 H7 L13 4 V20 L7 15 H3 Z"/>
+      <path class="icon-on" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 9.5 Q18.5 12 16 14.5"/>
+      <path class="icon-on" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M18.2 7 Q22 12 18.2 17"/>
+      <path class="icon-off" fill="currentColor" d="M3 9 H7 L13 4 V20 L7 15 H3 Z"/>
+      <path class="icon-off" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 9 L21 15 M21 9 L16 15"/>
+    </svg>
+  </button>
   <div class="scene" aria-hidden="true">
     <svg class="scene-art" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice">
       <defs>
@@ -150,16 +159,12 @@
     <main id="app">
       <section id="screen-start" class="screen is-active" aria-labelledby="start-heading">
         <h2 id="start-heading">Name that plate</h2>
-        <p class="tagline">Fifty states. Twelve seconds. Don’t blink.</p>
         <ul class="stats" aria-label="Game setup">
           <li><strong id="stat-questions">10</strong><span>plates</span></li>
           <li><strong id="stat-seconds">12</strong><span>seconds</span></li>
           <li><strong id="stat-choices">4</strong><span>choices</span></li>
         </ul>
-        <p id="how-to" class="how">
-          Ten plates, drawn from all 50 states. Four choices and 12 seconds on each one.
-          If the clock hits zero, that plate is a miss. The state name is painted off the plate, so you have to know the art.
-        </p>
+        <p id="how-to" class="how">Welcome to the open road! Ten plates, 50 possible states, and only 12 seconds to call each one. No names, no maps, just the art. Think you know your plates? Let's see how far you get before the highway patrol pulls you over!</p>
         <p id="start-status" class="status" role="status">Loading the deck…</p>
         <button id="start-btn" class="play" type="button" disabled>Start driving</button>
       </section>
