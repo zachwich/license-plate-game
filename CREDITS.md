@@ -4,7 +4,7 @@ License Plate Game shows real US license plate photographs. Each file in `images
 
 Photos marked **resized** were scaled to a maximum width of 1200 pixels and saved as JPEG so the game loads quickly. A resized copy stays under the same license as the original.
 
-Every file the game shows in `images/plates/` is a modified copy. The state name, and any URL or slogan that names the state, was painted out and blended into the surrounding color, texture, and artwork so the photo can be used as a guessing puzzle. On Florida, Georgia, Kentucky, Minnesota, Montana, Nebraska, and Tennessee, a silhouette or outline of the state was filled in the same way. The unmodified photo (already resized, where that applied) is kept in `images/plates/original/`. These changes are noted here and in the in-game credits. The cartoon title, cars, highway, and welcome signs are original drawings in the page, not photographs.
+Every file the game shows in `images/plates/` is a modified copy. The full area of the state name, generously padded, is covered with a soft mosaic (a coarse pixelation, slightly blurred) so no letters or partial strokes remain. The same mosaic covers any URL or slogan that names the state. On Florida, Georgia, Kentucky, Minnesota, Montana, Nebraska, and Tennessee, a silhouette or outline of the state is covered with that same mosaic. The unmodified photo (already resized, where that applied) is kept in `images/plates/original/`. These changes are noted here and in the in-game credits. The cartoon title, cars, highway, and welcome signs are original drawings in the page, not photographs.
 
 | State | Image | What it is | Author | License | Source |
 | --- | --- | --- | --- | --- | --- |

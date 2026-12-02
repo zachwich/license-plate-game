@@ -24,6 +24,7 @@
   const namedLine = document.getElementById("named-line");
   const missedWrap = document.getElementById("missed-wrap");
   const againBtn = document.getElementById("again-btn");
+  const menuBtn = document.getElementById("menu-btn");
   const live = document.getElementById("live");
   const creditsDialog = document.getElementById("credits-dialog");
   const creditsList = document.getElementById("credits-list");
@@ -421,6 +422,7 @@
   document.getElementById("quit-btn").addEventListener("click", quitToStart);
   startBtn.addEventListener("click", startRound);
   againBtn.addEventListener("click", startRound);
+  menuBtn.addEventListener("click", quitToStart);
 
   document.addEventListener("keydown", function (event) {
     if (!screens.game.classList.contains("is-active") || locked) return;
@@ -482,7 +484,7 @@
       timer.setAttribute("aria-valuemax", String(secondsPerQuestion));
       howTo.textContent = questionsPerGame + " plates, drawn from all " + states.length
         + " states. " + choiceCount + " choices and " + secondsPerQuestion
-        + " seconds on each one. If the clock hits zero, that plate is a miss. The state name is painted off the plate, so you have to know the art.";
+        + " seconds on each one. If the clock hits zero, that plate is a miss. The state name is covered, so you have to know the art.";
       buildCredits();
       startStatus.textContent = "";
       startBtn.disabled = false;

@@ -232,6 +232,18 @@ h2 {
   box-shadow: 0 4px 0 #a97812;
 }
 
+.result-actions {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.play-menu {
+  background: #f4efe2;
+  color: #1b2a4a;
+  box-shadow: 0 10px 0 #8d8374;
+}
+
 @media (hover: hover) {
   .play:not(:disabled):hover { transform: translateY(-2px); }
   .choice:not(:disabled):hover { transform: translateY(-2px); }
@@ -606,7 +618,7 @@ dialog::backdrop { background: rgba(6, 8, 12, 0.72); }
   left: 0;
   right: 0;
   bottom: 0;
-  height: 150px;
+  height: 176px;
   background: #4d5563;
   border-top: 7px solid #3d6a38;
   overflow: hidden;
@@ -625,7 +637,7 @@ dialog::backdrop { background: rgba(6, 8, 12, 0.72); }
   position: absolute;
   left: 0;
   right: 0;
-  top: 62px;
+  top: 78px;
   height: 6px;
   background: repeating-linear-gradient(90deg, #f7f4ee 0 42px, transparent 42px 84px);
 }
@@ -638,8 +650,8 @@ dialog::backdrop { background: rgba(6, 8, 12, 0.72); }
   overflow: hidden;
 }
 
-.lane-far { top: 12px; height: 46px; }
-.lane-near { bottom: 4px; height: 58px; }
+.lane-far { top: 10px; height: 64px; }
+.lane-near { bottom: 2px; height: 92px; }
 
 .mover {
   position: absolute;
@@ -649,17 +661,21 @@ dialog::backdrop { background: rgba(6, 8, 12, 0.72); }
 }
 
 .mover svg { display: block; height: auto; }
-.lane-far .mover svg { width: 96px; }
-.lane-near .mover svg { width: 132px; }
-.mover-wrx svg { width: 146px; }
+.lane-far .mover svg { width: 118px; }
+.lane-near .mover svg { width: 168px; }
+.mover-suv-silver { color: #c5ced6; }
+.mover-suv-red { color: #9c2c38; }
+.mover-suv-charcoal { color: #2c3238; }
+.mover-wrx-blue { color: #0057c8; }
+.mover-wrx-white { color: #f7f9fc; }
 
 .lane-near .mover { animation-duration: 9s; }
 .lane-far .mover { animation-duration: 16s; }
-.mover-wrx { animation-delay: -1s; }
-.mover-red { animation-delay: -5.5s; }
-.mover-pathfinder { animation-delay: -2s; }
-.mover-blue { animation-delay: -7.4s; }
-.mover-gold { animation-delay: -12.7s; }
+.mover-wrx-blue { animation-delay: -1s; }
+.mover-suv-charcoal { animation-delay: -5.2s; }
+.mover-suv-silver { animation-delay: -2s; }
+.mover-wrx-white { animation-delay: -7.6s; }
+.mover-suv-red { animation-delay: -12.8s; }
 
 @keyframes drive {
   from { transform: translateX(-46vw); }
@@ -667,23 +683,22 @@ dialog::backdrop { background: rgba(6, 8, 12, 0.72); }
 }
 
 @media (max-width: 640px) {
-  .sky { padding-bottom: 118px; }
-  .highway { height: 112px; }
-  .lane-far { top: 8px; height: 38px; }
-  .lane-near { height: 48px; }
-  .hwy-dashes { top: 46px; }
-  .lane-far .mover svg { width: 74px; }
-  .lane-near .mover svg { width: 100px; }
-  .mover-wrx svg { width: 112px; }
+  .sky { padding-bottom: 136px; }
+  .highway { height: 130px; }
+  .lane-far { top: 6px; height: 46px; }
+  .lane-near { height: 66px; }
+  .hwy-dashes { top: 54px; }
+  .lane-far .mover svg { width: 86px; }
+  .lane-near .mover svg { width: 120px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
   .play, .choice { transition: none; }
   .mover { animation: none; }
-  .mover-pathfinder { left: 8%; }
-  .mover-blue { left: 42%; }
-  .mover-gold { left: 72%; }
-  .mover-wrx { left: 18%; }
-  .mover-red { left: 62%; }
+  .mover-suv-silver { left: 6%; }
+  .mover-wrx-white { left: 38%; }
+  .mover-suv-red { left: 70%; }
+  .mover-wrx-blue { left: 16%; }
+  .mover-suv-charcoal { left: 58%; }
 }
