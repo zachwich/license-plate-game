@@ -23,6 +23,7 @@
   const namedLine = document.getElementById("named-line");
   const missedWrap = document.getElementById("missed-wrap");
   const againBtn = document.getElementById("again-btn");
+  const nextBtn = document.getElementById("next-btn");
   const menuBtn = document.getElementById("menu-btn");
   const live = document.getElementById("live");
   const creditsDialog = document.getElementById("credits-dialog");
@@ -166,17 +167,21 @@
     if (MENU_MELODY[i]) tone(bedVoices, midi(MENU_MELODY[i]), time, 0.16, "square", 0.14);
   }
 
+  const QUESTION_STEP = 0.46;
+  const QUESTION_MELODY = [62, 65, 69, 65, 64, 60, 62, 0];
+
   function playQuestionStep(index, time, rush) {
-    tone(bedVoices, rush ? 1760 : 1240, time, 0.045, "square", rush ? 0.14 : 0.07);
-    if (index % 2 === 0) {
-      const lift = rush ? (index % 8) * 18 : 0;
-      tone(bedVoices, (rush ? 220 : 146) + lift, time, rush ? 0.11 : 0.18, "sawtooth", rush ? 0.1 : 0.06);
+    const i = index % QUESTION_MELODY.length;
+    tone(bedVoices, rush ? 830 : 740, time, rush ? 0.03 : 0.045, "sine", rush ? 0.12 : 0.06);
+    if (i % 4 === 0) tone(bedVoices, rush ? 196 : 147, time, rush ? 0.1 : 0.2, "triangle", rush ? 0.1 : 0.055);
+    if (QUESTION_MELODY[i]) {
+      tone(bedVoices, midi(QUESTION_MELODY[i] + (rush ? 12 : 0)), time, rush ? 0.08 : 0.18, "triangle", rush ? 0.09 : 0.05);
     }
   }
 
   function pumpBed() {
     if (!bed || !audioCtx || muted) return;
-    const step = bed === "question" ? (questionRush ? 0.22 : 0.5) : 0.23;
+    const step = bed === "question" ? (questionRush ? QUESTION_STEP * 0.44 : QUESTION_STEP) : 0.23;
     const horizon = audioCtx.currentTime + 0.28;
     while (bedNext < horizon) {
       if (bed === "menu") playMenuStep(bedStep, bedNext);
@@ -407,17 +412,25 @@
     });
 
     live.textContent = qLabel.textContent + ". " + secondsPerQuestion + " seconds.";
+    nextBtn.hidden = true;
     qLabel.focus({ preventScroll: true });
     questionRush = false;
     startBed("question");
     startClock(token);
   }
 
+  function goNext() {
+    if (nextBtn.hidden) return;
+    nextBtn.hidden = true;
+    qIndex += 1;
+    if (qIndex >= round.length) showResults();
+    else showQuestion();
+  }
+
   function lockIn(pickedName, timedOut) {
     if (locked) return;
     locked = true;
     clearTimers();
-    const token = activeToken;
     const question = round[qIndex];
     const correct = !timedOut && pickedName === question.state.name;
     question.outcome = correct ? "correct" : timedOut ? "timeout" : "wrong";
@@ -448,15 +461,14 @@
     live.textContent = message;
     plateImg.alt = question.state.name + " license plate";
     stopBed();
+    questionRush = false;
     if (correct) playHorn();
     else playSiren();
 
-    feedbackTimer = setTimeout(function () {
-      if (token !== activeToken) return;
-      qIndex += 1;
-      if (qIndex >= round.length) showResults();
-      else showQuestion();
-    }, correct ? 700 : 1250);
+    nextBtn.textContent = qIndex + 1 >= round.length ? "See results" : "Next";
+    nextBtn.hidden = false;
+    nextBtn.focus({ preventScroll: true });
+    nextBtn.scrollIntoView({ block: "nearest" });
   }
 
   const RESULT_TIERS = [
@@ -659,6 +671,7 @@
     clearTimers();
     activeToken += 1;
     questionRush = false;
+    nextBtn.hidden = true;
     showScreen("start");
     startBed("menu");
     live.textContent = "Round ended.";
@@ -668,6 +681,16 @@
   startBtn.addEventListener("click", startRound);
   againBtn.addEventListener("click", startRound);
   menuBtn.addEventListener("click", quitToStart);
+  nextBtn.addEventListener("click", goNext);
+
+  document.addEventListener("keydown", function (event) {
+    if (nextBtn.hidden || creditsDialog.open) return;
+    if (event.key !== "Enter" && event.key !== " ") return;
+    if (event.metaKey || event.ctrlKey || event.altKey) return;
+    if (event.target === nextBtn) return;
+    event.preventDefault();
+    goNext();
+  });
 
   document.addEventListener("keydown", function (event) {
     if (!screens.game.classList.contains("is-active") || locked) return;

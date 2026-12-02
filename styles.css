@@ -253,6 +253,9 @@ h2 {
 
 .sky:has(#screen-start.is-active) main { flex: 0 0 auto; }
 
+#next-btn { margin-top: 16px; }
+#next-btn[hidden] { display: none; }
+
 .play:disabled {
   opacity: 0.55;
   cursor: not-allowed;
