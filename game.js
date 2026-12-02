@@ -43,6 +43,136 @@
   let feedbackTimer = 0;
   let raf = 0;
 
+  const muteBtn = document.getElementById("mute-btn");
+  const SOUND_KEY = "lpg-muted";
+  let muted = false;
+  let gestureUsed = false;
+  let audioCtx = null;
+  let master = null;
+  let musicOn = false;
+  let musicTimer = 0;
+  let nextNoteAt = 0;
+  let musicStep = 0;
+  const musicVoices = [];
+  const EIGHTH = 0.25;
+  const MELODY = [72, 0, 76, 0, 79, 0, 76, 79, 69, 0, 72, 0, 76, 0, 74, 72, 65, 0, 69, 0, 72, 0, 69, 67, 67, 0, 71, 0, 74, 0, 71, 67];
+  const BASS = [48, 0, 0, 0, 43, 0, 0, 0, 45, 0, 0, 0, 40, 0, 0, 0, 41, 0, 0, 0, 48, 0, 0, 0, 43, 0, 0, 0, 38, 0, 0, 0];
+
+  try {
+    muted = localStorage.getItem(SOUND_KEY) === "1";
+  } catch (err) {
+    muted = false;
+  }
+
+  function rememberMute() {
+    try {
+      localStorage.setItem(SOUND_KEY, muted ? "1" : "0");
+    } catch (err) {
+      /* private mode can refuse storage; the in-memory choice still applies */
+    }
+  }
+
+  function paintMute() {
+    muteBtn.classList.toggle("is-muted", muted);
+    muteBtn.setAttribute("aria-pressed", muted ? "true" : "false");
+    muteBtn.setAttribute("aria-label", muted ? "Unmute music" : "Mute music");
+  }
+
+  function midi(note) {
+    return 440 * Math.pow(2, (note - 69) / 12);
+  }
+
+  function ensureAudio() {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    if (!audioCtx) {
+      audioCtx = new AC();
+      master = audioCtx.createGain();
+      master.gain.value = 1;
+      master.connect(audioCtx.destination);
+    }
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    return audioCtx;
+  }
+
+  function blip(freq, time, dur, type, peak) {
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, time);
+    gain.gain.setValueAtTime(0.0001, time);
+    gain.gain.exponentialRampToValueAtTime(peak, time + 0.02);
+    gain.gain.exponentialRampToValueAtTime(0.0001, time + dur);
+    osc.connect(gain);
+    gain.connect(master);
+    osc.start(time);
+    osc.stop(time + dur + 0.04);
+    musicVoices.push(osc);
+    osc.onended = function () {
+      const at = musicVoices.indexOf(osc);
+      if (at >= 0) musicVoices.splice(at, 1);
+    };
+  }
+
+  function playMusicStep(index, time) {
+    const i = index % MELODY.length;
+    if (MELODY[i]) blip(midi(MELODY[i]), time, 0.2, "square", 0.45);
+    if (BASS[i]) blip(midi(BASS[i]), time, 0.34, "triangle", 0.4);
+  }
+
+  function pumpMusic() {
+    if (!musicOn || !audioCtx) return;
+    const horizon = audioCtx.currentTime + 0.25;
+    while (nextNoteAt < horizon) {
+      playMusicStep(musicStep, nextNoteAt);
+      nextNoteAt += EIGHTH;
+      musicStep += 1;
+    }
+    musicTimer = setTimeout(pumpMusic, 60);
+  }
+
+  function startMusic() {
+    if (muted) return;
+    const ctx = ensureAudio();
+    if (!ctx || musicOn) return;
+    musicOn = true;
+    nextNoteAt = ctx.currentTime + 0.05;
+    musicStep = 0;
+    pumpMusic();
+  }
+
+  function stopMusic() {
+    musicOn = false;
+    clearTimeout(musicTimer);
+    musicVoices.splice(0).forEach(function (voice) {
+      try { voice.stop(); } catch (err) { /* already ended */ }
+    });
+  }
+
+  function fromMuteControl(event) {
+    return event.target && event.target.closest && event.target.closest("#mute-btn");
+  }
+
+  function onFirstGesture(event) {
+    if (gestureUsed || fromMuteControl(event)) return;
+    gestureUsed = true;
+    if (!muted) startMusic();
+  }
+
+  paintMute();
+  document.addEventListener("pointerdown", onFirstGesture, true);
+  document.addEventListener("keydown", onFirstGesture, true);
+  document.addEventListener("click", onFirstGesture, true);
+
+  muteBtn.addEventListener("click", function () {
+    gestureUsed = true;
+    muted = !muted;
+    rememberMute();
+    paintMute();
+    if (muted) stopMusic();
+    else startMusic();
+  });
+
   plateImg.draggable = false;
 
   function shuffle(list) {
