@@ -49,14 +49,16 @@
   let gestureUsed = false;
   let audioCtx = null;
   let master = null;
-  let musicOn = false;
-  let musicTimer = 0;
-  let nextNoteAt = 0;
-  let musicStep = 0;
-  const musicVoices = [];
-  const EIGHTH = 0.25;
-  const MELODY = [72, 0, 76, 0, 79, 0, 76, 79, 69, 0, 72, 0, 76, 0, 74, 72, 65, 0, 69, 0, 72, 0, 69, 67, 67, 0, 71, 0, 74, 0, 71, 67];
-  const BASS = [48, 0, 0, 0, 43, 0, 0, 0, 45, 0, 0, 0, 40, 0, 0, 0, 41, 0, 0, 0, 48, 0, 0, 0, 43, 0, 0, 0, 38, 0, 0, 0];
+  let noiseBuf = null;
+  let bed = null;
+  let bedTimer = 0;
+  let bedNext = 0;
+  let bedStep = 0;
+  let questionRush = false;
+  const bedVoices = [];
+  const stingVoices = [];
+  const MENU_MELODY = [76, 0, 79, 81, 79, 0, 84, 81, 79, 76, 74, 0, 76, 79, 76, 0, 72, 0, 76, 79, 76, 0, 81, 79, 77, 74, 72, 0, 74, 76, 74, 0];
+  const MENU_BASS = [48, 0, 0, 48, 0, 0, 48, 55, 45, 0, 0, 45, 0, 0, 45, 52, 41, 0, 0, 41, 0, 0, 41, 48, 43, 0, 0, 43, 0, 0, 43, 50];
 
   try {
     muted = localStorage.getItem(SOUND_KEY) === "1";
@@ -75,7 +77,7 @@
   function paintMute() {
     muteBtn.classList.toggle("is-muted", muted);
     muteBtn.setAttribute("aria-pressed", muted ? "true" : "false");
-    muteBtn.setAttribute("aria-label", muted ? "Unmute music" : "Mute music");
+    muteBtn.setAttribute("aria-label", muted ? "Unmute sound" : "Mute sound");
   }
 
   function midi(note) {
@@ -92,71 +94,169 @@
       master.connect(audioCtx.destination);
     }
     if (audioCtx.state === "suspended") audioCtx.resume();
+    const poke = audioCtx.createBufferSource();
+    poke.buffer = audioCtx.createBuffer(1, 1, audioCtx.sampleRate);
+    poke.connect(master);
+    poke.start(0);
     return audioCtx;
   }
 
-  function blip(freq, time, dur, type, peak) {
+  function holdVoice(list, node) {
+    list.push(node);
+    node.onended = function () {
+      const at = list.indexOf(node);
+      if (at >= 0) list.splice(at, 1);
+    };
+  }
+
+  function stopNodes(list) {
+    list.splice(0).forEach(function (node) {
+      try { node.stop(); } catch (err) { /* already ended */ }
+    });
+  }
+
+  function tone(list, freq, time, dur, type, peak, freqTo) {
     const osc = audioCtx.createOscillator();
     const gain = audioCtx.createGain();
     osc.type = type;
-    osc.frequency.setValueAtTime(freq, time);
+    osc.frequency.setValueAtTime(Math.max(1, freq), time);
+    if (freqTo) osc.frequency.exponentialRampToValueAtTime(Math.max(1, freqTo), time + dur);
     gain.gain.setValueAtTime(0.0001, time);
-    gain.gain.exponentialRampToValueAtTime(peak, time + 0.02);
+    gain.gain.exponentialRampToValueAtTime(peak, time + Math.min(0.02, dur * 0.3));
     gain.gain.exponentialRampToValueAtTime(0.0001, time + dur);
     osc.connect(gain);
     gain.connect(master);
     osc.start(time);
-    osc.stop(time + dur + 0.04);
-    musicVoices.push(osc);
-    osc.onended = function () {
-      const at = musicVoices.indexOf(osc);
-      if (at >= 0) musicVoices.splice(at, 1);
-    };
+    osc.stop(time + dur + 0.05);
+    holdVoice(list, osc);
   }
 
-  function playMusicStep(index, time) {
-    const i = index % MELODY.length;
-    if (MELODY[i]) blip(midi(MELODY[i]), time, 0.2, "square", 0.45);
-    if (BASS[i]) blip(midi(BASS[i]), time, 0.34, "triangle", 0.4);
-  }
-
-  function pumpMusic() {
-    if (!musicOn || !audioCtx) return;
-    const horizon = audioCtx.currentTime + 0.25;
-    while (nextNoteAt < horizon) {
-      playMusicStep(musicStep, nextNoteAt);
-      nextNoteAt += EIGHTH;
-      musicStep += 1;
+  function noiseHit(list, time, dur, peak, freq, q) {
+    if (!noiseBuf) {
+      const len = audioCtx.sampleRate;
+      noiseBuf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+      const data = noiseBuf.getChannelData(0);
+      for (let i = 0; i < len; i += 1) data[i] = Math.random() * 2 - 1;
     }
-    musicTimer = setTimeout(pumpMusic, 60);
+    const src = audioCtx.createBufferSource();
+    const filter = audioCtx.createBiquadFilter();
+    const gain = audioCtx.createGain();
+    src.buffer = noiseBuf;
+    src.loop = true;
+    filter.type = "bandpass";
+    filter.frequency.setValueAtTime(freq, time);
+    filter.Q.value = q;
+    gain.gain.setValueAtTime(0.0001, time);
+    gain.gain.exponentialRampToValueAtTime(peak, time + 0.008);
+    gain.gain.exponentialRampToValueAtTime(0.0001, time + dur);
+    src.connect(filter);
+    filter.connect(gain);
+    gain.connect(master);
+    src.start(time);
+    src.stop(time + dur + 0.03);
+    holdVoice(list, src);
   }
 
-  function startMusic() {
+  function playMenuStep(index, time) {
+    const i = index % MENU_MELODY.length;
+    if (i % 4 === 0) noiseHit(bedVoices, time, 0.09, 0.28, 90, 0.7);
+    if (i % 8 === 4) noiseHit(bedVoices, time, 0.07, 0.16, 1800, 0.8);
+    noiseHit(bedVoices, time, 0.03, i % 2 ? 0.035 : 0.06, 7000, 0.6);
+    if (MENU_BASS[i]) tone(bedVoices, midi(MENU_BASS[i]), time, 0.18, "triangle", 0.22);
+    if (MENU_MELODY[i]) tone(bedVoices, midi(MENU_MELODY[i]), time, 0.16, "square", 0.14);
+  }
+
+  function playQuestionStep(index, time, rush) {
+    tone(bedVoices, rush ? 1760 : 1240, time, 0.045, "square", rush ? 0.14 : 0.07);
+    if (index % 2 === 0) {
+      const lift = rush ? (index % 8) * 18 : 0;
+      tone(bedVoices, (rush ? 220 : 146) + lift, time, rush ? 0.11 : 0.18, "sawtooth", rush ? 0.1 : 0.06);
+    }
+  }
+
+  function pumpBed() {
+    if (!bed || !audioCtx || muted) return;
+    const step = bed === "question" ? (questionRush ? 0.22 : 0.5) : 0.23;
+    const horizon = audioCtx.currentTime + 0.28;
+    while (bedNext < horizon) {
+      if (bed === "menu") playMenuStep(bedStep, bedNext);
+      else playQuestionStep(bedStep, bedNext, questionRush);
+      bedNext += step;
+      bedStep += 1;
+    }
+    bedTimer = setTimeout(pumpBed, 50);
+  }
+
+  function stopBed() {
+    bed = null;
+    clearTimeout(bedTimer);
+    stopNodes(bedVoices);
+  }
+
+  function startBed(kind) {
+    stopBed();
+    stopNodes(stingVoices);
+    bed = kind;
     if (muted) return;
     const ctx = ensureAudio();
-    if (!ctx || musicOn) return;
-    musicOn = true;
-    nextNoteAt = ctx.currentTime + 0.05;
-    musicStep = 0;
-    pumpMusic();
+    if (!ctx) return;
+    bedNext = ctx.currentTime + 0.04;
+    bedStep = 0;
+    pumpBed();
   }
 
-  function stopMusic() {
-    musicOn = false;
-    clearTimeout(musicTimer);
-    musicVoices.splice(0).forEach(function (voice) {
-      try { voice.stop(); } catch (err) { /* already ended */ }
+  function playHorn() {
+    if (muted || !ensureAudio()) return;
+    const t = audioCtx.currentTime + 0.01;
+    tone(stingVoices, 466, t, 0.12, "square", 0.26);
+    tone(stingVoices, 587, t, 0.12, "square", 0.16);
+    tone(stingVoices, 466, t + 0.18, 0.16, "square", 0.28);
+    tone(stingVoices, 587, t + 0.18, 0.16, "square", 0.18);
+    tone(stingVoices, 1047, t + 0.36, 0.16, "triangle", 0.2);
+  }
+
+  function playSiren() {
+    if (muted || !ensureAudio()) return;
+    const t = audioCtx.currentTime + 0.01;
+    tone(stingVoices, 520, t, 0.28, "sawtooth", 0.22, 1380);
+    tone(stingVoices, 1380, t + 0.28, 0.26, "sawtooth", 0.18, 640);
+    tone(stingVoices, 560, t + 0.54, 0.26, "sawtooth", 0.2, 1460);
+    noiseHit(stingVoices, t, 0.12, 0.14, 180, 0.6);
+  }
+
+  function playFanfare(correctCount, total) {
+    if (muted || !ensureAudio()) return;
+    const n = scoreOnTenScale(correctCount, total);
+    const t = audioCtx.currentTime + 0.02;
+    let notes;
+    if (n <= 3) notes = [55, 51, 48];
+    else if (n <= 6) notes = [60, 64, 67, 72];
+    else if (n <= 8) notes = [60, 64, 67, 72, 76];
+    else notes = [60, 64, 67, 72, 76, 79, 84];
+    notes.forEach(function (note, i) {
+      const dur = i === notes.length - 1 ? 0.42 : 0.2;
+      tone(stingVoices, midi(note), t + i * 0.11, dur, n <= 3 ? "square" : "triangle", n >= 9 ? 0.3 : 0.24);
+      if (n >= 7) tone(stingVoices, midi(note - 12), t + i * 0.11, dur, "triangle", 0.1);
     });
   }
 
-  function fromMuteControl(event) {
-    return event.target && event.target.closest && event.target.closest("#mute-btn");
+  function soundForScreen() {
+    if (muted) return;
+    if (screens.game.classList.contains("is-active") && !locked) startBed("question");
+    else if (screens.results.classList.contains("is-active")) playFanfare(score, round.length || 10);
+    else if (screens.start.classList.contains("is-active")) startBed("menu");
+  }
+
+  function controlOf(event, selector) {
+    return event.target && event.target.closest && event.target.closest(selector);
   }
 
   function onFirstGesture(event) {
-    if (gestureUsed || fromMuteControl(event)) return;
+    if (gestureUsed || controlOf(event, "#mute-btn")) return;
     gestureUsed = true;
-    if (!muted) startMusic();
+    if (!ensureAudio() || muted) return;
+    if (controlOf(event, "#start-btn, #again-btn")) return;
+    soundForScreen();
   }
 
   paintMute();
@@ -169,8 +269,13 @@
     muted = !muted;
     rememberMute();
     paintMute();
-    if (muted) stopMusic();
-    else startMusic();
+    if (muted) {
+      stopBed();
+      stopNodes(stingVoices);
+      return;
+    }
+    ensureAudio();
+    soundForScreen();
   });
 
   plateImg.draggable = false;
@@ -261,6 +366,7 @@
       if (token !== activeToken) return;
       const left = Math.max(0, limitMs - (now - started));
       paintTimer(left, limitMs);
+      questionRush = left > 0 && left <= 4000;
       if (left > 0) raf = requestAnimationFrame(frame);
     };
     raf = requestAnimationFrame(frame);
@@ -302,6 +408,8 @@
 
     live.textContent = qLabel.textContent + ". " + secondsPerQuestion + " seconds.";
     qLabel.focus({ preventScroll: true });
+    questionRush = false;
+    startBed("question");
     startClock(token);
   }
 
@@ -339,6 +447,9 @@
     statusEl.classList.add(correct ? "is-good" : "is-bad");
     live.textContent = message;
     plateImg.alt = question.state.name + " license plate";
+    stopBed();
+    if (correct) playHorn();
+    else playSiren();
 
     feedbackTimer = setTimeout(function () {
       if (token !== activeToken) return;
@@ -465,7 +576,10 @@
 
   function showResults() {
     clearTimers();
+    stopBed();
+    stopNodes(stingVoices);
     const total = round.length;
+    playFanfare(score, total);
     const tier = tierForScore(score, total);
     const title = tier.titles[Math.floor(Math.random() * tier.titles.length)];
     scoreBig.textContent = String(score);
@@ -544,7 +658,9 @@
   function quitToStart() {
     clearTimers();
     activeToken += 1;
+    questionRush = false;
     showScreen("start");
+    startBed("menu");
     live.textContent = "Round ended.";
   }
 
