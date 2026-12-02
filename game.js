@@ -7,7 +7,6 @@
 
   const startBtn = document.getElementById("start-btn");
   const startStatus = document.getElementById("start-status");
-  const howTo = document.getElementById("how-to");
   const qLabel = document.getElementById("q-label");
   const scoreValue = document.getElementById("score-value");
   const timerReadout = document.getElementById("timer-readout");
@@ -482,9 +481,6 @@
       document.getElementById("stat-seconds").textContent = String(secondsPerQuestion);
       document.getElementById("stat-choices").textContent = String(choiceCount);
       timer.setAttribute("aria-valuemax", String(secondsPerQuestion));
-      howTo.textContent = questionsPerGame + " plates, drawn from all " + states.length
-        + " states. " + choiceCount + " choices and " + secondsPerQuestion
-        + " seconds on each one. If the clock hits zero, that plate is a miss. The state name is covered, so you have to know the art.";
       buildCredits();
       startStatus.textContent = "";
       startBtn.disabled = false;
