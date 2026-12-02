@@ -10,22 +10,84 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="scene" aria-hidden="true">
+    <svg class="scene-art" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="skygrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#7ec8f8"/>
+          <stop offset="0.55" stop-color="#b7e3fb"/>
+          <stop offset="1" stop-color="#ffe7a3"/>
+        </linearGradient>
+      </defs>
+      <rect width="1200" height="800" fill="url(#skygrad)"/>
+      <circle cx="980" cy="120" r="54" fill="#ffe56a"/>
+      <circle cx="180" cy="150" r="28" fill="#fff"/>
+      <circle cx="210" cy="150" r="22" fill="#fff"/>
+      <circle cx="155" cy="158" r="18" fill="#fff"/>
+      <circle cx="620" cy="110" r="22" fill="#fff"/>
+      <circle cx="646" cy="112" r="16" fill="#fff"/>
+      <path d="M0 470 C 180 400 280 430 420 470 C 560 510 700 390 860 450 C 1000 500 1100 430 1200 460 L 1200 800 L 0 800 Z" fill="#7dbe6a"/>
+      <path d="M0 540 C 200 490 340 560 520 530 C 720 496 860 560 1200 520 L 1200 800 L 0 800 Z" fill="#5aa356"/>
+      <g transform="translate(70 430)">
+        <rect x="18" y="36" width="8" height="70" fill="#8a5a32"/>
+        <path d="M0 36 h150 l-16 46 H16 Z" fill="#2f6b3a"/>
+        <path d="M8 46 h118 v28 H22 Z" fill="#f4efe2"/>
+        <text x="67" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#234024">Welcome to Maine</text>
+      </g>
+      <g transform="translate(980 400)">
+        <rect x="18" y="28" width="8" height="78" fill="#8a5a32"/>
+        <path d="M0 28 h160 l-16 50 H16 Z" fill="#c4492a"/>
+        <path d="M8 40 h128 v30 H22 Z" fill="#fff6df"/>
+        <text x="72" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#6d2414">Welcome to Nevada</text>
+      </g>
+      <rect x="0" y="640" width="1200" height="160" fill="#4d5563"/>
+      <rect x="0" y="668" width="1200" height="14" fill="#f2c14e"/>
+      <g fill="#f7f4ee">
+        <rect x="40" y="712" width="70" height="10"/>
+        <rect x="180" y="712" width="70" height="10"/>
+        <rect x="320" y="712" width="70" height="10"/>
+        <rect x="460" y="712" width="70" height="10"/>
+        <rect x="600" y="712" width="70" height="10"/>
+        <rect x="740" y="712" width="70" height="10"/>
+        <rect x="880" y="712" width="70" height="10"/>
+        <rect x="1020" y="712" width="70" height="10"/>
+      </g>
+      <g transform="translate(430 560)">
+        <rect x="16" y="40" width="10" height="80" fill="#6b4428"/>
+        <path d="M0 40 h170 l-14 48 H14 Z" fill="#1f4e89"/>
+        <path d="M10 50 h136 v28 H22 Z" fill="#fff"/>
+        <text x="78" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#163a66">Welcome to Ohio</text>
+      </g>
+    </svg>
+    <div class="car-lane">
+      <svg class="car car-a" viewBox="0 0 120 48" aria-hidden="true">
+        <ellipse cx="28" cy="40" rx="8" ry="8" fill="#243044"/>
+        <ellipse cx="92" cy="40" rx="8" ry="8" fill="#243044"/>
+        <path d="M14 34 h92 a8 8 0 0 0 8-8 v-4 H22 l10-12 h40 l14 12 h20 v12 a8 8 0 0 1-8 8 H22 a8 8 0 0 1-8-8z" fill="#e23d3d"/>
+        <path d="M40 14 h28 l8 10 H34z" fill="#d7f1ff"/>
+      </svg>
+      <svg class="car car-b" viewBox="0 0 120 48" aria-hidden="true">
+        <ellipse cx="28" cy="40" rx="8" ry="8" fill="#243044"/>
+        <ellipse cx="92" cy="40" rx="8" ry="8" fill="#243044"/>
+        <path d="M10 36 h100 a6 6 0 0 0 6-6 v-6 H18 l12-14 h36 l16 14 h28 v12 a6 6 0 0 1-6 6 H16 a6 6 0 0 1-6-6z" fill="#3d7ee0"/>
+        <path d="M38 12 h30 l10 12 H30z" fill="#d7f1ff"/>
+      </svg>
+      <svg class="car car-c" viewBox="0 0 120 48" aria-hidden="true">
+        <ellipse cx="30" cy="40" rx="8" ry="8" fill="#243044"/>
+        <ellipse cx="90" cy="40" rx="8" ry="8" fill="#243044"/>
+        <path d="M16 34 h88 a8 8 0 0 0 8-8 v-2 H24 l8-10 h46 l12 10 h22 v10 a8 8 0 0 1-8 8 H24 a8 8 0 0 1-8-8z" fill="#f2c14e"/>
+        <path d="M40 16 h34 l8 8 H34z" fill="#d7f1ff"/>
+      </svg>
+    </div>
+  </div>
   <div class="sky">
     <header class="site-header">
-      <div class="brand">
-        <svg class="shield" viewBox="0 0 64 72" aria-hidden="true">
-          <path d="M6 4h52v34c0 20-26 30-26 30S6 58 6 38V4z" fill="#163f86"/>
-          <path d="M10 8h44v30c0 16-22 25-22 25S10 54 10 38V8z" fill="#1d4fa3"/>
-          <text x="32" y="28" text-anchor="middle" fill="#fff" font-size="11" font-family="Oswald, Arial, sans-serif">US</text>
-          <text x="32" y="48" text-anchor="middle" fill="#fff" font-size="18" font-family="Oswald, Arial, sans-serif">50</text>
-        </svg>
-        <p class="brand-name">License Plate Game</p>
-      </div>
+      <h1 id="title" class="logo">License Plate Game</h1>
     </header>
 
     <main id="app">
-      <section id="screen-start" class="screen is-active" aria-labelledby="title">
-        <h1 id="title">Name that plate</h1>
+      <section id="screen-start" class="screen is-active" aria-labelledby="start-heading">
+        <h2 id="start-heading">Name that plate</h2>
         <p class="tagline">Fifty states. Twelve seconds. Don’t blink.</p>
         <ul class="stats" aria-label="Game setup">
           <li><strong id="stat-questions">10</strong><span>plates</span></li>
@@ -34,7 +96,7 @@
         </ul>
         <p id="how-to" class="how">
           Ten plates, drawn from all 50 states. Four choices and 12 seconds on each one.
-          If the clock hits zero, that plate is a miss. You have to be able to see the plate art.
+          If the clock hits zero, that plate is a miss. The state name is painted off the plate, so you have to know the art.
         </p>
         <p id="start-status" class="status" role="status">Loading the deck…</p>
         <button id="start-btn" class="play" type="button" disabled>Start driving</button>
@@ -95,8 +157,9 @@
       </header>
       <p class="credits-intro">
         Every plate photo is from Wikimedia Commons under a license that allows reuse,
-        and the file itself lives in this project. “Resized” means the copy was scaled
-        down for faster loading. The plate was not redesigned. Full table: CREDITS.md in the repo.
+        and the file itself lives in this project. The copy the game shows has the state
+        name painted out. On a few plates the state silhouette was filled in too.
+        Unedited copies are in images/plates/original/. Full table: CREDITS.md in the repo.
       </p>
       <ul id="credits-list" class="credits-list"></ul>
     </div>

@@ -10,7 +10,7 @@ A plate comes up. You get four state names — the right one, plus three others 
 
 At the end you get your score, and every miss is shown again with the plate and the correct state. **Play again** deals a new set of 10.
 
-Plenty of plates print the state name right on the metal. That’s left as-is for this version; the timer is what makes it a game. More plate designs can be added per state later, and the game will pick among them at random.
+The state name is painted off each plate, and a state-shaped silhouette is filled in where a plate had one, so the art is the clue. More plate designs can be added per state later, and the game will pick among them at random. Unedited photos are in `images/plates/original/`.
 
 ## Run it locally
 

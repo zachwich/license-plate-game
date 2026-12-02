@@ -5,3 +5,7 @@ Licensed under the SIL Open Font License, Version 1.1. See OFL.txt.
 Source Sans 3
 Copyright 2020 The Source Sans 3 Project Authors (https://github.com/adobe-fonts/source-sans)
 Licensed under the SIL Open Font License, Version 1.1. See OFL.txt.
+
+Luckiest Guy
+Copyright 2010 The Luckiest Guy Project Authors (Brian J. Bonislawsky)
+Licensed under the SIL Open Font License, Version 1.1. See OFL.txt.

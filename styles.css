@@ -30,6 +30,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Luckiest Guy";
+  src: url("fonts/luckiest-guy.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg: #12151c;
   --ink: #f6f1e6;
@@ -55,9 +63,7 @@ body {
   font-family: var(--body);
   font-size: 1.05rem;
   line-height: 1.45;
-  background:
-    radial-gradient(ellipse 90% 45% at 50% -10%, #31425f 0%, transparent 58%),
-    linear-gradient(#1a2030 0%, var(--bg) 42%, #0e1014 100%);
+  background: #7ec8f8;
 }
 
 button { font: inherit; cursor: pointer; }
@@ -65,15 +71,34 @@ button { font: inherit; cursor: pointer; }
 img { max-width: 100%; display: block; }
 
 .sky {
-  width: min(680px, 100%);
+  position: relative;
+  z-index: 1;
+  width: min(680px, calc(100% - 20px));
   margin: 0 auto;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  padding: max(16px, env(safe-area-inset-top)) 16px max(28px, env(safe-area-inset-bottom));
+  padding: max(64px, env(safe-area-inset-top)) 0 max(20px, env(safe-area-inset-bottom));
 }
 
-main { flex: 1 0 auto; }
+main, .site-footer {
+  background: #161a22;
+  margin: 0 8px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+main {
+  flex: 1 0 auto;
+  border-radius: 22px 22px 0 0;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.site-footer {
+  border-radius: 0 0 22px 22px;
+  margin-bottom: 12px;
+}
 
 .site-header { padding: 4px 2px 12px; }
 
@@ -85,13 +110,23 @@ main { flex: 1 0 auto; }
 
 .shield { width: 42px; height: 48px; flex: none; }
 
-.brand-name {
-  margin: 0;
-  font-family: var(--display);
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  font-size: clamp(1.15rem, 4.2vw, 1.55rem);
+.logo {
+  margin: 4px 8px 10px;
+  text-align: center;
+  font-family: "Luckiest Guy", "Arial Black", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  font-size: clamp(2.15rem, 8vw, 3.5rem);
+  line-height: 0.95;
+  color: #ffe14a;
+  -webkit-text-stroke: 0.045em #1b2a4a;
+  paint-order: stroke fill;
+  text-shadow: 0.055em 0.07em 0 #e23d3d;
+}
+
+#start-heading {
+  font-size: clamp(2rem, 8vw, 3.2rem);
 }
 
 .screen { display: none; }
@@ -433,8 +468,9 @@ h2 {
   align-items: center;
   justify-content: space-between;
   gap: 4px 12px;
-  margin-top: 28px;
+  margin-top: 0;
   padding-top: 8px;
+  padding-bottom: 14px;
   color: var(--muted);
   font-size: 0.95rem;
 }
@@ -520,7 +556,50 @@ dialog::backdrop { background: rgba(6, 8, 12, 0.72); }
   .hint { display: none; }
 }
 
+.scene {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.scene-art {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.car-lane {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 6px;
+  height: 52px;
+  overflow: hidden;
+}
+
+.car {
+  position: absolute;
+  top: 4px;
+  width: 96px;
+  height: 42px;
+}
+
+.car-a { animation: drive 13s linear infinite; }
+.car-b { animation: drive 18s linear infinite; animation-delay: -7s; width: 78px; top: 0; }
+.car-c { animation: drive 22s linear infinite; animation-delay: -13s; width: 88px; top: 8px; }
+
+@keyframes drive {
+  from { transform: translateX(-30vw); }
+  to { transform: translateX(120vw); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
   .play, .choice { transition: none; }
+  .car { animation: none; }
+  .car-a { left: 6%; }
+  .car-b { left: 40%; }
+  .car-c { left: 72%; }
 }

@@ -98,6 +98,7 @@
         item.append(document.createTextNode(". "));
         item.append(externalLink(plate.source, "Source"));
         if (plate.resized) item.append(document.createTextNode(" Resized for the web."));
+        if (plate.modified) item.append(document.createTextNode(" " + plate.modified));
         creditsList.append(item);
       });
     });
@@ -379,7 +380,7 @@
       timer.setAttribute("aria-valuemax", String(secondsPerQuestion));
       howTo.textContent = questionsPerGame + " plates, drawn from all " + states.length
         + " states. " + choiceCount + " choices and " + secondsPerQuestion
-        + " seconds on each one. If the clock hits zero, that plate is a miss. You have to be able to see the plate art.";
+        + " seconds on each one. If the clock hits zero, that plate is a miss. The state name is painted off the plate, so you have to know the art.";
       buildCredits();
       startStatus.textContent = "";
       startBtn.disabled = false;
