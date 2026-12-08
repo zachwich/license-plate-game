@@ -17,6 +17,28 @@
           "source": "https://commons.wikimedia.org/wiki/File:1996_Alabama_license_plate_11X9_130.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/al-2.jpg",
+          "label": "1988 Alabama passenger license plate",
+          "author": "Alabama Department of Revenue Motor Vehicle Division",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1988_Alabama_passenger_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1988",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
+        },
+        {
+          "image": "images/plates/al-3.jpg",
+          "label": "1976–1981 Alabama license plate with 1978 sticker",
+          "author": "State of Alabama",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Alabama_license_plate,_1976%E2%80%931981_with_1978_sticker.png",
+          "resized": true,
+          "status": "retired",
+          "years": "1976–1981",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
         }
       ]
     },
@@ -32,6 +54,29 @@
           "source": "https://commons.wikimedia.org/wiki/File:Alaska_2020_License_Plate.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ak-2.jpg",
+          "label": "1975 Alaska License Plate",
+          "author": "Auinone",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1975_Alaska_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1975",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
+        },
+        {
+          "image": "images/plates/ak-3.jpg",
+          "label": "1974 Alaska passenger license plate",
+          "author": "Zcarstvnz",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Alaska_1974_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1974",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -48,6 +93,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/az-2.jpg",
+          "label": "1977 Arizona Historic Vehicle License Plate",
+          "author": "DodgeCaravan17",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1977_Arizona_Historic_Vehicle_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1977",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/az-3.jpg",
+          "label": "1915 Arizona License Plate",
+          "author": "DodgeCaravan17",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1915_Arizona_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1915",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -64,6 +133,30 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ar-2.jpg",
+          "label": "1989 Arkansas license plate ZBX 822",
+          "author": "Marduk",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1989_Arkansas_license_plate_ZBX_822.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1989",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/ar-3.jpg",
+          "label": "1926 Arkansas license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1926_Arkansas_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1926",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -79,6 +172,29 @@
           "source": "https://commons.wikimedia.org/wiki/File:California_2018_License_Plate.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ca-2.jpg",
+          "label": "1930 California license plate 6X-92-76",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1930_California_license_plate_6X-92-76.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1930",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/ca-3.jpg",
+          "label": "California 3sam123 Sample license plate 1992",
+          "author": "Wikimedia Commons contributor",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3ACalifornia_3sam123_Sample_license_plate_1992.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1992",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
         }
       ]
     },
@@ -95,6 +211,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/co-2.jpg",
+          "label": "1975 Colorado license plate - Number YF 2076",
+          "author": "Marduk",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1975_Colorado_license_plate_-_Number_YF_2076.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1975",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/co-3.jpg",
+          "label": "1965 Colorado license plate",
+          "author": "Mpetersn",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:65ColoradoPlate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1965",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -104,12 +244,36 @@
       "plates": [
         {
           "image": "images/plates/ct.jpg",
-          "label": "2013\u20132015 passenger plate",
+          "label": "2013–2015 passenger plate",
           "author": "David Nicholson",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:2013_to_2015_Connecticut_license_plate.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ct-2.jpg",
+          "label": "FZ-2192 Connecticut 1974",
+          "author": "Mr.choppers",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AFZ-2192_Connecticut_1974.png",
+          "resized": true,
+          "status": "retired",
+          "years": "1974",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/ct-3.jpg",
+          "label": "2015 to Present Connecticut license plate",
+          "author": "David Nicholson",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A2015_to_Present_Connecticut_license_plate.jpg",
+          "resized": true,
+          "status": "current",
+          "years": "2015–present",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -125,6 +289,30 @@
           "source": "https://commons.wikimedia.org/wiki/File:2001_Delaware_license_plate_532484.jpg",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/de-2.jpg",
+          "label": "1995 Delaware license plate - 292932",
+          "author": "Stcttolson",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1995_Delaware_license_plate_-_292932.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1995",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/de-3.jpg",
+          "label": "Delaware Senate majority whip plate",
+          "author": "Mckaysalisbury",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Delaware_Whip_Plate.jpg",
+          "resized": true,
+          "status": "current",
+          "years": "specialty",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -141,6 +329,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate. State silhouette filled in."
+        },
+        {
+          "image": "images/plates/fl-2.jpg",
+          "label": "1970 Florida license plate 64WW2412",
+          "author": "Tontig Fox",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1970_Florida_license_plate_64WW2412.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1970",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/fl-3.jpg",
+          "label": "1956 Florida (USA) License Plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1956_Florida_%28USA%29_License_Plate.JPG",
+          "resized": true,
+          "status": "retired",
+          "years": "1956",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -157,6 +369,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "resized": true,
           "modified": "State name painted out to match the plate. State silhouette filled in."
+        },
+        {
+          "image": "images/plates/ga-2.jpg",
+          "label": "1996-2003 Georgia license plate Wildlife",
+          "author": "Mr. License Plate",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1996-2003_Georgia_license_plate_Wildlife.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1996–2003",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "image": "images/plates/ga-3.jpg",
+          "label": "1957 Georgia (USA) passenger license plate",
+          "author": "Absecon 49",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1957_Georgia_%28USA%29_passenger_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1957",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
         }
       ]
     },
@@ -172,6 +408,29 @@
           "source": "https://commons.wikimedia.org/wiki/File:Hawaiian_sample_license_plate%2C_2025.png",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/hi-2.jpg",
+          "label": "1976 Hawaii license plate 565-895",
+          "author": "Jaycarlcooper",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1976_Hawaii_license_plate_565-895.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1976",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
+        },
+        {
+          "image": "images/plates/hi-3.jpg",
+          "label": "1933 Hawaii license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1933_Hawaii_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1933",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -187,6 +446,30 @@
           "source": "https://commons.wikimedia.org/wiki/File:Idaho_1990_license_plate_-_8B_58_507.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/id-2.jpg",
+          "label": "1968-70 Idaho License Plate",
+          "author": "DodgeCaravan17",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1968-70_Idaho_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1968",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/id-3.jpg",
+          "label": "Idaho License Plate 1983",
+          "author": "DicycleUser",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AIdaho_License_Plate_1983.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1983",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ]
     },
@@ -203,6 +486,30 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/il-2.jpg",
+          "label": "1976 Illinois license plate",
+          "author": "Dan Adelman",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1976_Illinois_license_plate.png",
+          "resized": true,
+          "status": "retired",
+          "years": "1976",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/il-3.jpg",
+          "label": "1915 Illinois License Plate Front",
+          "author": "DodgeCaravan17",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1915_Illinois_License_Plate_Front.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1915",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -218,6 +525,30 @@
           "source": "https://commons.wikimedia.org/wiki/File:Indiana_license_plate.jpg",
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/in-2.jpg",
+          "label": "1962 Indiana license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1962_Indiana_license_plate.JPG",
+          "resized": true,
+          "status": "retired",
+          "years": "1962",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/in-3.jpg",
+          "label": "1920 Indiana License Plate",
+          "author": "DodgeCaravan17",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1920_Indiana_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1920",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -233,6 +564,30 @@
           "source": "https://commons.wikimedia.org/wiki/File:Iowa_license_plate.jpg",
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ia-2.jpg",
+          "label": "Iowa 1980 license plate - BGN 804",
+          "author": "Jaycarlcooper",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AIowa_1980_license_plate_-_BGN_804.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1980",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/ia-3.jpg",
+          "label": "1930 Iowa license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1930_Iowa_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1930",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -249,6 +604,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ks-2.jpg",
+          "label": "1963 Kansas license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1963_Kansas_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1963",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/ks-3.jpg",
+          "label": "Kansas In God We Trust specialty plate",
+          "author": "Cloud County Treasurers Office, Kansas",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:In_God_We_Trust_Kansas_License_Plate.jpg",
+          "resized": true,
+          "status": "current",
+          "years": "specialty",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -264,6 +643,29 @@
           "source": "https://commons.wikimedia.org/wiki/File:Kentucky_License_Plate_2021.jpg",
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "modified": "State name painted out to match the plate. State silhouette filled in."
+        },
+        {
+          "image": "images/plates/ky-2.jpg",
+          "label": "1948 Kentucky passenger license plate",
+          "author": "Absecon 59",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1948_Kentucky_passenger_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1948",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
+        },
+        {
+          "image": "images/plates/ky-3.jpg",
+          "label": "1940 Kentucky license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1940_Kentucky_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1940",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -280,6 +682,28 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/la-2.jpg",
+          "label": "1964-65 Louisiana license plate",
+          "author": "Absecon 49",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1964-65_Louisiana_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1964",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
+        },
+        {
+          "image": "images/plates/la-3.jpg",
+          "label": "1915 Louisiana license plate",
+          "author": "Absecon 49",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1915_Louisiana_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1915",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
         }
       ]
     },
@@ -294,6 +718,30 @@
           "license": "Public domain",
           "source": "https://commons.wikimedia.org/wiki/File:Sample_license_plate_of_Maine%2C_2025.png",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/me-2.jpg",
+          "label": "Maine 1987 License Plate",
+          "author": "Awmcphee",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AMaine_1987_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1987",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "image": "images/plates/me-3.jpg",
+          "label": "1918 Maine license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1918_Maine_license_plate.JPG",
+          "resized": true,
+          "status": "retired",
+          "years": "1918",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -309,6 +757,30 @@
           "source": "https://commons.wikimedia.org/wiki/File:Maryland_2016_License_Plate.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/md-2.jpg",
+          "label": "1980 Maryland License Plate",
+          "author": "Shoaler",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1980_Maryland_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1980",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/md-3.jpg",
+          "label": "1957 MD license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1957_MD_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1957",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -325,6 +797,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ma-2.jpg",
+          "label": "Boston Bruins Plate Mass",
+          "author": "Whaldude",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABoston_Bruins_Plate_Mass.png",
+          "resized": true,
+          "status": "retired",
+          "years": "unknown",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/ma-3.jpg",
+          "label": "1914 Massachusetts License Plate",
+          "author": "DodgeCaravan17",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1914_Massachusetts_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1914",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -340,6 +836,30 @@
           "source": "https://commons.wikimedia.org/wiki/File:2017_Michigan_state_license_plate%2C_DNJ-0955.jpg",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/mi-2.jpg",
+          "label": "1976 MICHIGAN license plate",
+          "author": "JonRmurdock",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1976_MICHIGAN_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1976",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/mi-3.jpg",
+          "label": "2022 Michigan Water-Winter Wonderland plate",
+          "author": "KaveretFan",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2022MichiganWater-WinterWonderlandLicensePlate.png",
+          "resized": true,
+          "status": "current",
+          "years": "2022",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -355,6 +875,30 @@
           "source": "https://commons.wikimedia.org/wiki/File:ABC_123_currently_MN_plate_from_my_collection.png",
           "resized": true,
           "modified": "State name painted out to match the plate. State silhouette filled in."
+        },
+        {
+          "image": "images/plates/mn-2.jpg",
+          "label": "1986 Minnesota license plate",
+          "author": "Andrewbmbox",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1986_Minnesota_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1986",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/mn-3.jpg",
+          "label": "1941 Minnesota license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1941_Minnesota_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1941",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
     },
@@ -370,6 +914,30 @@
           "source": "https://commons.wikimedia.org/wiki/File:Mississippi_2024_license_plate.jpg",
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ms-2.jpg",
+          "label": "1981 Mississippi license plate NHP 893",
+          "author": "Jaycarlcooper",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1981_Mississippi_license_plate_NHP_893.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1981",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/ms-3.jpg",
+          "label": "1919 Mississippi license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1919_Mississippi_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1919",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -386,6 +954,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/mo-2.jpg",
+          "label": "Missouri 1997 License Plate",
+          "author": "EpixRu",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AMissouri_1997_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1997",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/mo-3.jpg",
+          "label": "1929 Missouri license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1929_Missouri_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1929",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -395,12 +987,36 @@
       "plates": [
         {
           "image": "images/plates/mt.jpg",
-          "label": "2010\u2013present standard plate",
+          "label": "2010–present standard plate",
           "author": "Broz1014",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Montana_2010-present_standard_plate_(new_font).jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "modified": "State name painted out to match the plate. State silhouette filled in."
+        },
+        {
+          "image": "images/plates/mt-2.jpg",
+          "label": "1990 Montana license plate, 4-158874",
+          "author": "Jaycarlcooper",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1990_Montana_license_plate%2C_4-158874.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1990",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/mt-3.jpg",
+          "label": "2004 Montana license plate",
+          "author": "JBAkin",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2004MontanaPlate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "2004",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
         }
       ]
     },
@@ -417,6 +1033,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate. State silhouette filled in."
+        },
+        {
+          "image": "images/plates/ne-2.jpg",
+          "label": "1987 Nebraska license plate 1-D4623",
+          "author": "Jaycarlcooper",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1987_Nebraska_license_plate_1-D4623.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1987",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/ne-3.jpg",
+          "label": "1916 Nebraska license plate 41963",
+          "author": "Zcarstvnz",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1916_Nebraska_license_plate_41963.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1916",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -432,6 +1072,30 @@
           "source": "https://commons.wikimedia.org/wiki/File:2017_Nevada_license_plate.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/nv-2.jpg",
+          "label": "1984 Nevada License plate Clark County",
+          "author": "Mhuy222",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1984_Nevada_License_plate_Clark_County.png",
+          "resized": true,
+          "status": "retired",
+          "years": "1984",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/nv-3.jpg",
+          "label": "1930 Nevada license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1930_Nevada_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1930",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -447,6 +1111,30 @@
           "source": "https://commons.wikimedia.org/wiki/File:New_Hampshire_license_plate.jpg",
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/nh-2.jpg",
+          "label": "1986 New Hampshire sample plate",
+          "author": "Tckma",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1986_New_Hampshire_sample_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1986",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/nh-3.jpg",
+          "label": "1914 New Hampshire License Plate",
+          "author": "DodgeCaravan17",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1914_New_Hampshire_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1914",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -462,6 +1150,29 @@
           "source": "https://commons.wikimedia.org/wiki/File:1997_New_Jersey_license_plate.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/nj-2.jpg",
+          "label": "1977 New Jersey License Plate",
+          "author": "Rouge Falconer",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1977_New_Jersey_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1977",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "image": "images/plates/nj-3.jpg",
+          "label": "1913 New Jersey passenger license plate",
+          "author": "Absecon 59",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1913_New_Jersey_passenger_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1913",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
         }
       ]
     },
@@ -478,6 +1189,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/nm-2.jpg",
+          "label": "2012 New Mexico centennial plate",
+          "author": "B.edit24",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A2012_New_Mexico_centennial_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "2012",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/nm-3.jpg",
+          "label": "1932 New Mexico license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1932_New_Mexico_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1932",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -494,6 +1229,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ny-2.jpg",
+          "label": "1953 New York license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1953_New_York_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1953",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/ny-3.jpg",
+          "label": "New York NY Senate 42 license plate",
+          "author": "Mr.choppers",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ANew_York_NY_Senate_42_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "unknown",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
     },
@@ -510,6 +1269,28 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/nc-2.jpg",
+          "label": "North Carolinian license plate, 1982–2007 series with April 1999 sticker",
+          "author": "Wikimedia Commons contributor",
+          "license": "See source",
+          "source": "https://commons.wikimedia.org/wiki/File:North_Carolinian_license_plate%2C_1982%E2%80%932007_series_with_April_1999_sticker.png",
+          "resized": true,
+          "status": "retired",
+          "years": "1982–2007",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
+        },
+        {
+          "image": "images/plates/nc-3.jpg",
+          "label": "1942 North Carolina license plate 536-184",
+          "author": "Absecon 59",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1942_North_Carolina_license_plate_536-184.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1942",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
         }
       ]
     },
@@ -526,6 +1307,30 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/nd-2.jpg",
+          "label": "NORTH DAKOTA 2010 -SPIRIT LAKE INDIAN TRIBE LICENSE PLATE - Flickr - …",
+          "author": "Jerry \"Woody\" from Edmonton, Canada",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ANORTH_DAKOTA_2010_-SPIRIT_LAKE_INDIAN_TRIBE_LICENSE_PLATE_-_Flickr_-_woody1778a.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "2010",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "image": "images/plates/nd-3.jpg",
+          "label": "1913 North Dakota License Plate",
+          "author": "Nodakpl8s",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1913_North_Dakota_License_Plate.png",
+          "resized": true,
+          "status": "retired",
+          "years": "1913",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -541,6 +1346,29 @@
           "source": "https://commons.wikimedia.org/wiki/File:1996_Ohio_License_Plate.jpg",
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/oh-2.jpg",
+          "label": "\"Sunburst\" Ohio License Plate",
+          "author": "Figurenladen",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3A%22Sunburst%22_Ohio_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "unknown",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
+        },
+        {
+          "image": "images/plates/oh-3.jpg",
+          "label": "1908 OH passenger plate",
+          "author": "Don O'Brien",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1908_OH_passenger_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1908",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
         }
       ]
     },
@@ -557,6 +1385,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ok-2.jpg",
+          "label": "License plate Oklahoma Cherokee Nation 772 3C4",
+          "author": "Elwood",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ALicense_plate_Oklahoma_Cherokee_Nation_772_3C4.jpeg",
+          "resized": true,
+          "status": "retired",
+          "years": "unknown",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/ok-3.jpg",
+          "label": "1924 Oklahoma license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1924_Oklahoma_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1924",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -573,6 +1425,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/or-2.jpg",
+          "label": "1980 Oregon Passenger License Plate",
+          "author": "PDXPhotoGuy84",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1980_Oregon_Passenger_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1980",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/or-3.jpg",
+          "label": "1921 Oregon license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1921_Oregon_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1921",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -589,6 +1465,29 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/pa-2.jpg",
+          "label": "1987 Pennsylvania license plate CBN-6749",
+          "author": "Zakker82",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1987_Pennsylvania_license_plate_CBN-6749.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1987",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "image": "images/plates/pa-3.jpg",
+          "label": "1971 Pennsylvania license plate 578-Q90",
+          "author": "Wikimedia Commons contributor",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1971_Pennsylvania_license_plate_578-Q90.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1971",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
         }
       ]
     },
@@ -605,6 +1504,30 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ri-2.jpg",
+          "label": "Rhode Island 1994 license plate - CV-473",
+          "author": "Jaycarlcooper",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ARhode_Island_1994_license_plate_-_CV-473.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1994",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/ri-3.jpg",
+          "label": "1921 Rhode Island license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1921_Rhode_Island_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1921",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -614,13 +1537,37 @@
       "plates": [
         {
           "image": "images/plates/sc.jpg",
-          "label": "1998\u20132008 passenger plate",
+          "label": "1998–2008 passenger plate",
           "author": "Connorm228",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:SC_Plate_98-08.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/sc-2.jpg",
+          "label": "1976 South Carolina license plate KMZ 219",
+          "author": "Awmcphee",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1976_South_Carolina_license_plate_KMZ_219.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1976",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "image": "images/plates/sc-3.jpg",
+          "label": "1927 South Carolina license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1927_South_Carolina_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1927",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -637,6 +1584,29 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/sd-2.jpg",
+          "label": "South Dakota license plate, 1976–1980 series with 1979 sticker",
+          "author": "State of South Dakota.",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3ASouth_Dakota_license_plate%2C_1976%E2%80%931980_series_with_1979_sticker.png",
+          "resized": true,
+          "status": "retired",
+          "years": "1976–1980",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
+        },
+        {
+          "image": "images/plates/sd-3.jpg",
+          "label": "South Dakota 2000 license plate - 1A07581",
+          "author": "Jaycarlcooper",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ASouth_Dakota_2000_license_plate_-_1A07581.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "2000",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
     },
@@ -653,6 +1623,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate. State silhouette filled in."
+        },
+        {
+          "image": "images/plates/tn-2.jpg",
+          "label": "1976 to 1982 Tennessee plate AAA000 format",
+          "author": "PlateNerd",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1976_to_1982_Tennessee_plate_AAA000_format.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1976–1982",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/tn-3.jpg",
+          "label": "1921 Tennessee license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1921_Tennessee_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1921",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -669,6 +1663,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/tx-2.jpg",
+          "label": "Texas 1988 license plate",
+          "author": "AllenLow",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ATexas_1988_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1988",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "image": "images/plates/tx-3.jpg",
+          "label": "1955 Texas license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1955_Texas_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1955",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -685,6 +1703,29 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/ut-2.jpg",
+          "label": "Utah license plate, 1980",
+          "author": "State of Utah",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3AUtah_license_plate%2C_1980.png",
+          "resized": true,
+          "status": "retired",
+          "years": "1980",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
+        },
+        {
+          "image": "images/plates/ut-3.jpg",
+          "label": "1937 Utah license plate",
+          "author": "Absecon 59",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1937_Utah_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1937",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -699,6 +1740,29 @@
           "license": "Public domain",
           "source": "https://commons.wikimedia.org/wiki/File:Vermont_1991_license_plate.jpg",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/vt-2.jpg",
+          "label": "1977–1984 Vermont license plate with 1981 sticker",
+          "author": "State of Vermont",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Vermont_license_plate,_1977%E2%80%931984_series_with_September_1981_sticker.png",
+          "resized": true,
+          "status": "retired",
+          "years": "1977–1984",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
+        },
+        {
+          "image": "images/plates/vt-3.jpg",
+          "label": "1942 Vermont license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1942_Vermont_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1942",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -713,6 +1777,30 @@
           "license": "Public domain",
           "source": "https://commons.wikimedia.org/wiki/File:Virginia_2016_License_Plate.jpg",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/va-2.jpg",
+          "label": "1976 Virginia license plate 111 112",
+          "author": "Monroe Dictator",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1976_Virginia_license_plate_111_112.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1976",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "image": "images/plates/va-3.jpg",
+          "label": "1921 Virginia license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1921_Virginia_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1921",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -729,6 +1817,30 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/wa-2.jpg",
+          "label": "Washington 1980 license plate - DNK 845",
+          "author": "Jaycarlcooper",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AWashington_1980_license_plate_-_DNK_845.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1980",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "image": "images/plates/wa-3.jpg",
+          "label": "1927 Washington license plate",
+          "author": "Absecon 49",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1927_Washington_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1927",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ]
     },
@@ -743,6 +1855,30 @@
           "license": "Public domain",
           "source": "https://commons.wikimedia.org/wiki/File:2008_West_Virginia_license_plate_-_NAD_434.jpg",
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/wv-2.jpg",
+          "label": "2002 West Virginia license plate 4JB 592",
+          "author": "Monroe Dictator",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A2002_West_Virginia_license_plate_4JB_592.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "2002",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "image": "images/plates/wv-3.jpg",
+          "label": "1909 West Virginia license plate",
+          "author": "Absecon 49",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1909_West_Virginia_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1909",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ]
     },
@@ -759,6 +1895,29 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/wi-2.jpg",
+          "label": "2014 Wisconsin Lac Courte Oreilles Tribal Plate A549",
+          "author": "GDog507",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A2014_Wisconsin_Lac_Courte_Oreilles_Tribal_Plate_A549.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "2014",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "image": "images/plates/wi-3.jpg",
+          "label": "1933 Wisconsin passenger car license plate",
+          "author": "GDog 0",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1933_Wisconsin_passenger_car_license_plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1933",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
         }
       ]
     },
@@ -768,12 +1927,35 @@
       "plates": [
         {
           "image": "images/plates/wy.jpg",
-          "label": "1988\u20131992 passenger plate",
+          "label": "1988–1992 passenger plate",
           "author": "State of Wyoming",
           "license": "Public domain",
           "source": "https://commons.wikimedia.org/wiki/File:Wyoming_license_plate%2C_1988-1992.png",
           "resized": true,
           "modified": "State name painted out to match the plate."
+        },
+        {
+          "image": "images/plates/wy-2.jpg",
+          "label": "1983-1987 Wyoming License Plate",
+          "author": "Wikimedia Commons contributor",
+          "license": "See source",
+          "source": "https://commons.wikimedia.org/wiki/File:1983-1987_Wyoming_License_Plate.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1983–1987",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible."
+        },
+        {
+          "image": "images/plates/wy-3.jpg",
+          "label": "1915 Wyoming License Plate -40",
+          "author": "Mr. Satterly",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A1915_Wyoming_License_Plate_-40.jpg",
+          "resized": true,
+          "status": "retired",
+          "years": "1915",
+          "modified": "State name covered with a tight mosaic. Serials, years, slogans, and other artwork were left visible.",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ]
     }
