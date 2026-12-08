@@ -644,18 +644,28 @@
     againBtn.focus();
   }
 
+  function platePool() {
+    const pool = [];
+    states.forEach(function (state) {
+      state.plates.forEach(function (plate) {
+        pool.push({ state: state, plate: plate });
+      });
+    });
+    return pool;
+  }
+
   function startRound() {
     clearTimers();
-    const deck = sample(states, questionsPerGame);
-    round = deck.map(function (state) {
-      const plate = state.plates[Math.floor(Math.random() * state.plates.length)];
+    const deck = sample(platePool(), questionsPerGame);
+    round = deck.map(function (item) {
+      const state = item.state;
       const distractors = sample(
         states.filter(function (other) { return other.id !== state.id; }),
         choiceCount - 1
       );
       return {
         state: state,
-        plate: plate,
+        plate: item.plate,
         choices: shuffle([state].concat(distractors)),
         outcome: null,
         pickedName: null,
@@ -729,8 +739,9 @@
       secondsPerQuestion = settings.secondsPerQuestion || 12;
       choiceCount = settings.choices || 4;
       states = data.states || [];
-      if (states.length < questionsPerGame || states.length < choiceCount) {
-        throw new Error("Not enough states in the deck");
+      const poolCount = states.reduce(function (n, state) { return n + state.plates.length; }, 0);
+      if (poolCount < questionsPerGame || states.length < choiceCount) {
+        throw new Error("Not enough plates in the deck");
       }
       const ids = new Set();
       states.forEach(function (state) {
